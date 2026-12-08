@@ -1,0 +1,37 @@
+# Render Blueprint for Kosh: one Docker web service (API + dashboard) in Singapore.
+# The database is Neon, outside Render. Step-by-step guide: docs/DEPLOY-RENDER.md
+services:
+  - type: web
+    name: kosh
+    runtime: docker
+    region: singapore            # same region as the Neon database (aws-ap-southeast-1)
+    plan: free                   # sleeps after ~15 idle minutes; switch to "starter" for real users (see docs/DEPLOY-RENDER.md)
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/healthz
+    numInstances: 1              # rate-limit counters are in memory; see docs/DEPLOYMENT.md before adding instances
+    autoDeployTrigger: checksPass  # deploy a push only after the GitHub Actions checks pass
+    buildFilter:
+      ignoredPaths:
+        - agents/**
+        - docs/**
+        - e2e/**
+        - "**/*.md"
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_REGION
+        value: Singapore
+      # 32 random bytes, base64, generated once by Render. Copy it from the dashboard and keep an
+      # offline backup: losing it makes stored MFA secrets and Instagram tokens unreadable.
+      - key: APP_ENCRYPTION_KEY
+        generateValue: true
+      # Asked for when you create the Blueprint. Never commit these values.
+      - key: DATABASE_URL          # Neon connection string, ending in ?sslmode=require
+        sync: false
+      - key: GRIEVANCE_OFFICER_NAME
+        sync: false
+      - key: GRIEVANCE_OFFICER_EMAIL
+        sync: false
+      # APP_ORIGIN is optional while you use the onrender.com address (Kosh then uses Render's
+      # RENDER_EXTERNAL_URL). Set it to https://your-domain when you add a custom domain.

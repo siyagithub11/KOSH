@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kosh</string>
+    <string name="channel_status">Kosh status</string>
+    <string name="notif_title">Kosh is active</string>
+    <string name="notif_text">Sharing %1$s with %2$s only</string>
+    <string name="notif_paused">Collection paused by %1$s</string>
+</resources>

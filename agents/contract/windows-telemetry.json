@@ -1,0 +1,8 @@
+{"collectedAt":"2026-11-14T08:15:30.1234567+00:00","agentVersion":"1.0.0","osVersion":"Windows 11 Pro","osBuild":"22631",
+ "health":{"batteryPercent":92,"charging":true,"batteryHealthPercent":87.0,"batteryCycleCount":212,
+  "storage":[{"label":"Disk C:","totalBytes":476000000000,"usedBytes":447000000000}],
+  "memory":{"totalBytes":16000000000,"availableBytes":6700000000},"lastBootAt":"2026-11-11T09:00:00.0000000+05:30","uptimeSeconds":260000,
+  "cpu":{"model":"13th Gen Intel(R) Core(TM) i7-1365U","loadPercent":18},"networkType":"wifi"},
+ "security":{"defenderEnabled":true,"realTimeProtection":true,"definitionsAgeDays":0,"lastScanAt":"2026-11-13T12:00:00.0000000+05:30","thirdPartyAntivirus":[],
+  "firewall":{"domain":true,"private":true,"public":true},"bitlocker":"off","secureBoot":true,"tpmPresent":true,"pendingUpdates":2},
+ "apps":[{"key":"Google Chrome|Google LLC","name":"Google Chrome","publisher":"Google LLC","version":"131.0.6778.86","installedAt":"2025-01-10T00:00:00.0000000+05:30","sizeBytes":1100000000,"startsAtLogin":false}]}

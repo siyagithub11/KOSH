@@ -1,0 +1,7 @@
+{"collectedAt":"2026-11-14T08:15:30.123Z","agentVersion":"1.0.0","osVersion":"Android 15","osBuild":"AP4A.250105.002",
+ "health":{"batteryPercent":78.0,"charging":false,"batteryTempC":31.5,"batteryCycleCount":212,
+  "storage":[{"label":"Internal storage","totalBytes":128000000000,"usedBytes":78000000000}],
+  "memory":{"totalBytes":8000000000,"availableBytes":3100000000},"uptimeSeconds":52000,"networkType":"wifi","screenLockSet":true,"securityPatch":"2026-10-05"},
+ "apps":[{"key":"com.whatsapp","name":"WhatsApp","isSystem":false,"installedAt":"2025-03-02T10:00:00Z","updatedAt":"2026-11-01T09:00:00Z","permissions":["camera","microphone","location","contacts"],"version":"2.24.23.78","sizeBytes":310000000},
+         {"key":"com.android.settings","name":"Settings","isSystem":true,"installedAt":"2008-12-31T00:00:00Z","updatedAt":"2008-12-31T00:00:00Z","permissions":[]}],
+ "usage":[{"appKey":"com.whatsapp","day":"2026-11-13","foregroundSeconds":2400,"launches":30,"lastUsedAt":"2026-11-14T08:10:00Z"}]}

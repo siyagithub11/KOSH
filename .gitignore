@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/
+agents/windows/**/bin/
+agents/windows/**/obj/
+agents/android/**/build/
+agents/android/.gradle/
+e2e/shots/
+e2e/node_modules/
